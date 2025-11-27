@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #EEEFF1;
+    font-family: "Jost", sans-serif;
+}
+.container{
+    max-width: 1240px;
+    margin: 0 auto;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.manu{
+    display: flex;
+    gap: 20px;
+}
+.manus{
+    text-decoration: none;
+    color: #1B1B1D;
+    font-weight: 600;
+    transition: 1s;
+    margin-top: 20px;
+}
+.alo{
+    font-size: 124px;
+    font-weight: 800;
+    width: 597px;
+    height: 420px;
+}
+.alos{
+    font-size: 64px;
+    font-weight: 800;
+    width: 512px;
+}
+.shop{
+    width: 56px;
+    height: 56px;
+    background-color: white;
+    border-radius: 50%;
+    padding-left: 15px;
+    padding-top: 15px;
+}
+.but{
+    width: 208px;
+    height: 56px;
+    border-radius: 30px;
+    background-color: #1B1B1D;
+    color: #EEEFF1;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.7s;
+}
+.but:hover{
+    width: 219px;
+    height: 67px;
+    font-size: 20px;
+}
+.buts{
+    width: 208px;
+    height: 56px;
+    border-radius: 30px;
+    background-color: #1B1B1D;
+    color: #EEEFF1;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.7s;
+    margin-top: 60px;
+}
+.buts:hover{
+    width: 219px;
+    height: 67px;
+    font-size: 20px;
+}
+.butse{
+    width: 208px;
+    height: 56px;
+    border-radius: 30px;
+    background-color: #1B1B1D;
+    color: #EEEFF1;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.7s;
+    margin-top: 60px;
+    margin-left: 50px;
+}
+.butse:hover{
+    width: 219px;
+    height: 67px;
+    font-size: 20px;
+}
+.butx{
+    width: 168px;
+    height: 56px;
+    border-radius: 30px;
+    background-color: #1B1B1D;
+    color: #EEEFF1;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.7s;
+    position: relative;
+    bottom: 100px;
+}
+.butx:hover{
+    width: 200px;
+    height: 67px;
+    font-size: 20px;
+}
+.b{
+    color: #1B1B1D;
+    font-weight: 400;
+    margin-left: 70px;
+    transition: 1s;
+}
+.b:hover{
+    color: rgb(123, 182, 34);
+}
+.mainone{
+    display: flex;
+    margin-top: 123px;
+    margin-bottom: 162px;
+}
+.imgc{
+    display: flex;
+}
+.bigcofe{
+    margin-top: 20px;
+    margin-left: 430px;
+}
+.manus:hover{
+    color: rgb(123, 182, 34);
+}
+.drink{
+    color: #64646A;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 60px;
+    transition: 1s;
+}
+.drink:hover{
+    color: rgb(123, 182, 34);
+}
+.drinkx{
+    color: #64646A;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 20px;
+    transition: 1s;
+    width: 512px;
+}
+.drinkx:hover{
+    color: rgb(123, 182, 34);
+}
+.drinks{
+    color: #64646A;
+    font-size: 24px;
+    font-weight: 400;
+    width: 604px;
+    text-align: center;
+    margin-left: 660px;
+    margin-top: 20px;
+    transition: 1s;
+}
+.drinks:hover{
+    color: rgb(123, 182, 34);
+}
+.drinkd{
+    color: #64646A;
+    font-size: 24px;
+    font-weight: 400;
+    transition: 1s;
+    position: relative;
+    bottom: 120px;
+}
+.drinkd:hover{
+    color: rgb(123, 182, 34);
+}
+.he{
+    font-size: 64px;
+    font-weight: 800;
+    text-align: center;
+}
+.starart{
+    background-color: rgb(242, 242, 242);
+    padding-top: 150px;
+}
+.starartt{
+    background-color: rgb(242, 242, 242);   
+}
+.aaaa{
+    background-color: rgb(242, 242, 242); 
+}
+.yarimcofe{
+    position: relative;
+    bottom: 200px;
+}
+.yarimcofeikki{
+    position: relative;
+    left: 1629px;
+    bottom: 200px;
+}
+.food{
+    width: 393px;
+    height: 540px;
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 40px;
+    position: relative;
+    bottom: 500px;
+    background-color: white;
+}
+.foods{
+    display: flex;
+    gap: 20px;
+}
+.imgfood{
+    margin-left: 70px;
+    margin-top: 30px;
+}
+.imgfoods{
+    position: relative;
+    bottom: 100px;
+}
+.foodstar{
+    width: 393px;
+    height: 471px;
+    border-radius: 20px;
+    border: 1px solid black;
+    padding: 40px;
+    position: relative;
+    bottom: 300px;
+    background-color: white;
+}
+.nono{
+    display: flex;
+    gap: 20px;
+}
+.money{
+    display: flex;
+    gap: 20px;
+}
+.moneyd{
+    position: relative;
+    bottom: 100px;
+}
+.ee{
+    width: 161px;
+
+}
+.ff{
+    display: flex;
+    position: relative;
+    bottom: 50px;
+}
+.rek{
+    background-color: rgb(242, 242, 242);
+    display: flex; 
+}
+.ker{
+    position: relative;
+    top: 300px;
+}
+.star{
+    width: 470px;
+    height: 648px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.pppp{
+    font-size: 20px;
+}
+.srur{
+    display: flex;
+    gap: 100px;
+}
